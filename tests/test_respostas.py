@@ -14,4 +14,4 @@ def test_resposta_detalhada():
 
         body = response.json()
         assert isinstance(body['usuarios'], list)
-        assert isinstance(body['quantidade'], list)
+        assert isinstance(body['quantidade'], int)
